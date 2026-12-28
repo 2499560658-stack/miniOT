@@ -1,0 +1,90 @@
+{
+  "model_used_for_selection": "miniOT-gene+iso",
+  "metric": "minimum mean per-spot RMSE",
+  "cohort": {
+    "split": "tuning spatial blocks",
+    "cells": 24326,
+    "spots": 1940
+  },
+  "selection": [
+    {
+      "search": "gamma and updates at graph strength 0.05",
+      "tested_gamma": [
+        100,
+        200,
+        400
+      ],
+      "tested_updates": [
+        3,
+        10,
+        25,
+        50,
+        75,
+        100
+      ],
+      "source": "reselect_gamma_comparison.tsv",
+      "best": {
+        "gamma": 400,
+        "updates": 3,
+        "rmse": 0.09565863
+      }
+    },
+    {
+      "search": "graph strength conditional on gamma 400 and update 3",
+      "source_job": 4484620,
+      "tested_strengths": [
+        {
+          "strength": 0.01,
+          "mean_rmse": 0.096037
+        },
+        {
+          "strength": 0.025,
+          "mean_rmse": 0.095779
+        },
+        {
+          "strength": 0.05,
+          "mean_rmse": 0.09565863
+        }
+      ],
+      "notes": "The 0.01 and 0.025 values are rounded to six decimals from the job log.",
+      "best_strength": 0.05
+    }
+  ],
+  "shared_settings": {
+    "gamma": 400,
+    "epsilon": 0.0025,
+    "updates": 3,
+    "learning_rate": 0.003,
+    "optimizer": "AdamW",
+    "weight_decay": 0.01,
+    "seed": 0,
+    "dtype": "float64"
+  },
+  "isoform_graph": {
+    "type": "original",
+    "strength": 0.05,
+    "neighbors": 8,
+    "shrinkage_umis": 5,
+    "edge_support_weighting": false
+  },
+  "transport_calibration": {
+    "theta": 0.25,
+    "tested_theta": [
+      0.0,
+      0.1,
+      0.25,
+      0.4,
+      0.55,
+      0.7,
+      0.85,
+      1.0
+    ],
+    "selection_model": "miniOT-gene+iso",
+    "selection_metric": "minimum tuning mean per-spot RMSE",
+    "tuning_mean_rmse_rounded": 0.093649,
+    "tuning_job": 4485068,
+    "matched_holdout_job": 4485236
+  },
+  "matched_prediction_job": 4483807,
+  "holdout_scoring_job": 4483962
+}

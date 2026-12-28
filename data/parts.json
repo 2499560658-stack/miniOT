@@ -1,0 +1,308 @@
+{
+  "Sample1_cellbin_adjusted.h5ad": [
+    {
+      "name": "Sample1_cellbin_adjusted.h5ad.part000",
+      "size": 33554432,
+      "sha256": "40c254bda10af35487abd806e3f99484a78463b6820914076a6e877723caf5fc"
+    },
+    {
+      "name": "Sample1_cellbin_adjusted.h5ad.part001",
+      "size": 33554432,
+      "sha256": "9d76873e98085d432f10025743a24563668a7d6f30d15914dd41a6fed6dd9155"
+    },
+    {
+      "name": "Sample1_cellbin_adjusted.h5ad.part002",
+      "size": 33554432,
+      "sha256": "cecafc09aaa1c456138e872d3e60b049828ba3d090f75a8938df034dae710b15"
+    },
+    {
+      "name": "Sample1_cellbin_adjusted.h5ad.part003",
+      "size": 33554432,
+      "sha256": "7ad911467180aad0d5f77014375e61282d3ae7941364585a6f892de366fbc986"
+    },
+    {
+      "name": "Sample1_cellbin_adjusted.h5ad.part004",
+      "size": 33554432,
+      "sha256": "5d931d8c252a71a6f33ed061cef6b6d16f0c8ca3fbdb58986d5b6380162e8e17"
+    },
+    {
+      "name": "Sample1_cellbin_adjusted.h5ad.part005",
+      "size": 33554432,
+      "sha256": "6f499f6203d3d6b2dec4cfeaf4fed29e8e800a36a3d926bb2a1d2600d55bc384"
+    },
+    {
+      "name": "Sample1_cellbin_adjusted.h5ad.part006",
+      "size": 33554432,
+      "sha256": "6a45b49a3c331af9509967209dc201ff7463b05d1384177a7b71df138e67b793"
+    },
+    {
+      "name": "Sample1_cellbin_adjusted.h5ad.part007",
+      "size": 33554432,
+      "sha256": "cfd5cd57094d91f9c2473aa20fad6150f5c24a974ad43333861dc7d4d9e3a3e5"
+    },
+    {
+      "name": "Sample1_cellbin_adjusted.h5ad.part008",
+      "size": 33554432,
+      "sha256": "c81e8a9fb0d345e2453fc11a01efcb7699421bcf75e6d928bf104c4194f4f4ce"
+    },
+    {
+      "name": "Sample1_cellbin_adjusted.h5ad.part009",
+      "size": 33554432,
+      "sha256": "18a47cd9bcd7c3eb9731565dda542ef2e7b318e1b8e8cca1e7343df036947e95"
+    },
+    {
+      "name": "Sample1_cellbin_adjusted.h5ad.part010",
+      "size": 33554432,
+      "sha256": "4eae7d26513d77bfe6c7af98389cc2092e7acf80cbb64d89a9420c0c6a359d29"
+    },
+    {
+      "name": "Sample1_cellbin_adjusted.h5ad.part011",
+      "size": 33554432,
+      "sha256": "b0ec1ced2abbe10f0687a40f1f5f36bcebe4bc1bd0083b86b400b407748cab2d"
+    },
+    {
+      "name": "Sample1_cellbin_adjusted.h5ad.part012",
+      "size": 33554432,
+      "sha256": "46737ebded9928a18df9c1ccc88fc57eec5ac8210ca8a0b943c5b39f0f3e070e"
+    },
+    {
+      "name": "Sample1_cellbin_adjusted.h5ad.part013",
+      "size": 33554432,
+      "sha256": "b2345755546985b9a59d5e348d2b60fe4802c9992536cf3bca44161678a31217"
+    },
+    {
+      "name": "Sample1_cellbin_adjusted.h5ad.part014",
+      "size": 33554432,
+      "sha256": "34f22fbd7627c28d827504d4aaa3610f8c599c69e5a7d5e8102a59a025b79339"
+    },
+    {
+      "name": "Sample1_cellbin_adjusted.h5ad.part015",
+      "size": 33554432,
+      "sha256": "9076eb0dc23e57588a836a6f2c43556e64695e0114ae447a769b38077d57b920"
+    },
+    {
+      "name": "Sample1_cellbin_adjusted.h5ad.part016",
+      "size": 33554432,
+      "sha256": "cf5109ff9188c7aa636103e4fb4c9c52b7a99b5d0bbb4b55877e881397939400"
+    },
+    {
+      "name": "Sample1_cellbin_adjusted.h5ad.part017",
+      "size": 33554432,
+      "sha256": "265b46f6c3566ea21b64a0eebc9bd670204aa3126ee8e624a5ff5ce221b89486"
+    },
+    {
+      "name": "Sample1_cellbin_adjusted.h5ad.part018",
+      "size": 33554432,
+      "sha256": "5e8b1efbcdd46bba0487ac2d40caadd9af72338a9575b4de41cecde5623c09d9"
+    },
+    {
+      "name": "Sample1_cellbin_adjusted.h5ad.part019",
+      "size": 33554432,
+      "sha256": "8cf55a89be1f037a640318ed26eea7135926b2487a762886bf0780dd1c5028af"
+    },
+    {
+      "name": "Sample1_cellbin_adjusted.h5ad.part020",
+      "size": 33554432,
+      "sha256": "e0d69807e7312d83f437a14dba7c0d477aef4ff5043110d732ffe5af3cb8e272"
+    },
+    {
+      "name": "Sample1_cellbin_adjusted.h5ad.part021",
+      "size": 33554432,
+      "sha256": "702b54ac237188594c03fc62ccf61bd538d9822a5a0d0f5e26ca280d9f5d3992"
+    },
+    {
+      "name": "Sample1_cellbin_adjusted.h5ad.part022",
+      "size": 33554432,
+      "sha256": "0aa3e0684db87985d55b034afc1bba3367abadfd2db83fbc4250fa07e5f53e3e"
+    },
+    {
+      "name": "Sample1_cellbin_adjusted.h5ad.part023",
+      "size": 25879513,
+      "sha256": "c199c6b65e53a59d85066692a30c4ceac4ca7ea6fc867143a4a0834d54666bb2"
+    }
+  ],
+  "S1_PB.UMI_filtered.ED4.allinfo.gz": [
+    {
+      "name": "S1_PB.UMI_filtered.ED4.allinfo.gz.part000",
+      "size": 33554432,
+      "sha256": "06189ef47b32b9e1f3891a68534956a7430e1b46865cf4557da45f36eae75f18"
+    },
+    {
+      "name": "S1_PB.UMI_filtered.ED4.allinfo.gz.part001",
+      "size": 33554432,
+      "sha256": "edef5b06c679c2272c4b1567930346e0e8e9acb32815a030f04e1761546df8fb"
+    },
+    {
+      "name": "S1_PB.UMI_filtered.ED4.allinfo.gz.part002",
+      "size": 33554432,
+      "sha256": "6f3bb6df3731ee2554d4ff83a015eb378266dccc39addae4456ac07aa30cf0a9"
+    },
+    {
+      "name": "S1_PB.UMI_filtered.ED4.allinfo.gz.part003",
+      "size": 33554432,
+      "sha256": "dc051a552eb3688a1cff5d412c5e4ee4bd06f96023dc70ad0d8cc5e5807d1da1"
+    },
+    {
+      "name": "S1_PB.UMI_filtered.ED4.allinfo.gz.part004",
+      "size": 33554432,
+      "sha256": "c85b3aedf60e2e18f718c3ff6bef4bb03c0579fad2d6481c5e1ab594b0fcabe7"
+    },
+    {
+      "name": "S1_PB.UMI_filtered.ED4.allinfo.gz.part005",
+      "size": 33554432,
+      "sha256": "c45593c5f72962d3de33ede1d946600c0427354502ac90820e034c71003f0d47"
+    },
+    {
+      "name": "S1_PB.UMI_filtered.ED4.allinfo.gz.part006",
+      "size": 33554432,
+      "sha256": "97ef2f94f5ebefa2ebb10eb4be13e595446da76615f1170120c39e8b0a081c34"
+    },
+    {
+      "name": "S1_PB.UMI_filtered.ED4.allinfo.gz.part007",
+      "size": 33554432,
+      "sha256": "967bf4869229416a77d36d049f2812fc1b9ff891c2034eef976943c4de6b4f1f"
+    },
+    {
+      "name": "S1_PB.UMI_filtered.ED4.allinfo.gz.part008",
+      "size": 33554432,
+      "sha256": "4806af48f5f1cbf23c8615a93b2e5d67018cf48ef579159a5ee9db2bb65e9bf5"
+    },
+    {
+      "name": "S1_PB.UMI_filtered.ED4.allinfo.gz.part009",
+      "size": 33554432,
+      "sha256": "e49cd99445b675518c48da922ad4a23b6cb7e5b60450c0e1a1a5d4b2063f6afe"
+    },
+    {
+      "name": "S1_PB.UMI_filtered.ED4.allinfo.gz.part010",
+      "size": 20883290,
+      "sha256": "e89f190f26604b65ea3877e7b8af6d882e9583b489afd58cf9250779ee878d22"
+    }
+  ],
+  "Sample1_barcodeToPos.CellID.tsv.gz": [
+    {
+      "name": "Sample1_barcodeToPos.CellID.tsv.gz.part000",
+      "size": 33554432,
+      "sha256": "c43490bf8c1d7bda6b4f01d3945df81231b92edb39c362fa9d87fe0b8d794e4a"
+    },
+    {
+      "name": "Sample1_barcodeToPos.CellID.tsv.gz.part001",
+      "size": 33554432,
+      "sha256": "9cb5b8b6b61fa02817ab33cfcac1935544266e827750db959ef9fefc3792f15e"
+    },
+    {
+      "name": "Sample1_barcodeToPos.CellID.tsv.gz.part002",
+      "size": 33554432,
+      "sha256": "f1fe6a89ad603f6fe24e66dac0e3015ff471e41844866c8c85cf3e85ca5729b8"
+    },
+    {
+      "name": "Sample1_barcodeToPos.CellID.tsv.gz.part003",
+      "size": 33554432,
+      "sha256": "e59b94f3cac5963ccf915e9ba2bdde55b5184fd703aed217e4970bb6b598d297"
+    },
+    {
+      "name": "Sample1_barcodeToPos.CellID.tsv.gz.part004",
+      "size": 33554432,
+      "sha256": "945fce62c6bd351bce4493815136c5486dc4e1ab832bb6fecc25c97a2ab2cd93"
+    },
+    {
+      "name": "Sample1_barcodeToPos.CellID.tsv.gz.part005",
+      "size": 33554432,
+      "sha256": "1eeaab526f7c1ea2babb61f8ac8d7d19c9b7fad5d56c9ecea991bc87373a6d55"
+    },
+    {
+      "name": "Sample1_barcodeToPos.CellID.tsv.gz.part006",
+      "size": 33554432,
+      "sha256": "7148189f1fff9265c64f2bfc408c740aa9b31d4dfe8bbc7004cd8d01e130fd7b"
+    },
+    {
+      "name": "Sample1_barcodeToPos.CellID.tsv.gz.part007",
+      "size": 33554432,
+      "sha256": "1a533c2ec64ebe8cefb4a4d208c20066c09461324caa0cfc2cba96d302f52ab3"
+    },
+    {
+      "name": "Sample1_barcodeToPos.CellID.tsv.gz.part008",
+      "size": 33554432,
+      "sha256": "bb4db390b587403e6fc7d311c68369989e117a40d0bdb02c2a6bcec1f2553787"
+    },
+    {
+      "name": "Sample1_barcodeToPos.CellID.tsv.gz.part009",
+      "size": 33554432,
+      "sha256": "126325fe738019344f61b7ff73f0e20fdcfb02d43506332fd876fa549def3b08"
+    },
+    {
+      "name": "Sample1_barcodeToPos.CellID.tsv.gz.part010",
+      "size": 33554432,
+      "sha256": "d96cb94cabcdaf07747a8862d6f9e4643cb47e47b935e83d34c053aede487198"
+    },
+    {
+      "name": "Sample1_barcodeToPos.CellID.tsv.gz.part011",
+      "size": 33554432,
+      "sha256": "f9cf5d1162d2e2941ac66ffdeca19df7f29972e281a23f4d8205492ba28686ee"
+    },
+    {
+      "name": "Sample1_barcodeToPos.CellID.tsv.gz.part012",
+      "size": 33554432,
+      "sha256": "b872a65f1c74c8ac32450381274451785992884818fdd33fe049d329cb4968bd"
+    },
+    {
+      "name": "Sample1_barcodeToPos.CellID.tsv.gz.part013",
+      "size": 33554432,
+      "sha256": "f2b24b07f0b8781f6cec1dca2291d5e97f26ef24b2e63f099b4ef458f8851950"
+    },
+    {
+      "name": "Sample1_barcodeToPos.CellID.tsv.gz.part014",
+      "size": 33554432,
+      "sha256": "f53ba5b42c17dd181ace9d72c281537a69a5846e3eebe33d81a04c099e9d7513"
+    },
+    {
+      "name": "Sample1_barcodeToPos.CellID.tsv.gz.part015",
+      "size": 33554432,
+      "sha256": "e2c108afecfc4164872e89a6e838148ba498bfda1892e13e1459ed9391b8dc9c"
+    },
+    {
+      "name": "Sample1_barcodeToPos.CellID.tsv.gz.part016",
+      "size": 33554432,
+      "sha256": "b47faf0c8dd4e2a66bcd734420a5ef745712cf1ab0e88063baf565c6e8c4a707"
+    },
+    {
+      "name": "Sample1_barcodeToPos.CellID.tsv.gz.part017",
+      "size": 33554432,
+      "sha256": "7cff41ed6a1e3f6ee39b01fad9926127773dabec9636557cec40cb5e552be773"
+    },
+    {
+      "name": "Sample1_barcodeToPos.CellID.tsv.gz.part018",
+      "size": 33554432,
+      "sha256": "4f05d44d4095d3d0ef89944fc1489e4079521a47b6952f062547e8e14607c6ab"
+    },
+    {
+      "name": "Sample1_barcodeToPos.CellID.tsv.gz.part019",
+      "size": 33554432,
+      "sha256": "54400be0be0f0fade491846670852996c6fd08cd041806d9c42cc3c66c1367d4"
+    },
+    {
+      "name": "Sample1_barcodeToPos.CellID.tsv.gz.part020",
+      "size": 33554432,
+      "sha256": "795ecc37061e38e1f5d3381bfe5b9da5f9fb6bc390812e9f3ce5c37148f91554"
+    },
+    {
+      "name": "Sample1_barcodeToPos.CellID.tsv.gz.part021",
+      "size": 33554432,
+      "sha256": "0f070265f24ba28639431faf61cc52d4d64709f165732ce04d6f9206d506cba2"
+    },
+    {
+      "name": "Sample1_barcodeToPos.CellID.tsv.gz.part022",
+      "size": 33554432,
+      "sha256": "51791cb2cc611a2478153b8220a5a3f26ab617a668a779f90ae8e7ddef92d35e"
+    },
+    {
+      "name": "Sample1_barcodeToPos.CellID.tsv.gz.part023",
+      "size": 33554432,
+      "sha256": "d84fc4df1d1e71ec0479a6ac2e2b8b6a2f634d21cdb1bbeade305b70d3eec88e"
+    },
+    {
+      "name": "Sample1_barcodeToPos.CellID.tsv.gz.part024",
+      "size": 18095070,
+      "sha256": "68c3b49fb63ad1ab66b5e5c82d074a0fac114292964316d2885303f788a43dbc"
+    }
+  ]
+}

@@ -1,0 +1,7 @@
+-r requirements-gpu.txt
+anndata==0.10.9
+scanpy==1.10.4
+POT==0.9.5
+novosparc==0.4.4
+tangram-sc==1.0.4
+scvi-tools==1.2.2

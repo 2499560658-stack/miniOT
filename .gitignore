@@ -1,0 +1,8 @@
+/work/
+/data/*.gz
+/data/*.h5ad
+/data/*.part
+__pycache__/
+.venv/
+*.pyc
+/data/.downloads/
