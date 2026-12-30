@@ -2,7 +2,7 @@
 
 基于 Spl-ISO-Seq2 Sample 1 的可复现实验。Step 1 在同一张切片内构建伪 spot，做转录本图正则化去卷积和最优传输。Step 2 先用增强版预测比例筛选相邻格点，再用原始切片的细胞坐标与单细胞表达核查具体细胞对。
 
-[实验报告](docs/小鼠脑miniOT实验报告.docx) · [数学建模与算法](docs/小鼠脑miniOT数学建模与算法.docx) · [Step 2 组会汇报](docs/小鼠脑Step2组会汇报.pptx) · [方法示意图](docs/workflow.png) · [原始数据](https://github.com/2499560658-stack/miniOT/releases/tag/sample1-v1)
+[数学建模与算法](docs/小鼠脑miniOT数学建模与算法.docx) · [方法示意图](docs/workflow.png) · [原始数据](https://github.com/2499560658-stack/miniOT/releases/tag/sample1-v1)
 
 ## 快速复现（CPU）
 
